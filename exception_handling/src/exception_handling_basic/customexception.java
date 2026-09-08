@@ -1,4 +1,4 @@
-package exception_handling_basic;
+ package exception_handling_basic;
 
 public class customexception {
 	public static void main(String[]args) {
@@ -7,7 +7,7 @@ public class customexception {
 		{
 			if(traffic_light.equals("red"))
 			{
-				throw new RedsignalException();
+				throw new RedSignalException();
 				
 			}
 			else if(traffic_light.equals("yellow"))
@@ -32,21 +32,34 @@ public class customexception {
 				
 			}
 		
-		
-
-	
+		finally
+		{
+			
+System.out .println("follw traffic rule")
+	}
+}
+class RedSignalException extends  Exception
+{
+public RedSignalException();
+{
+	super("Red signal hai re baba!");
+}
 }
 class YellowSignalException extends Exception
 {
 	public  YellowSignalException();
+{
 	super("slow down re baba!");
 }
-class GreenSignalException extends Exception
-	public GreenSignalException();
+}	
+ class GreenSignalException extends Exception
+{
+	public  GreenSignalException();
 super("you can go ahead exception!");
 }
+
 }
-}
+
 
 	
 	 
